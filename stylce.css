@@ -1,0 +1,74 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: aqua;
+}
+.main{
+    width: auto;
+    height: 800px;
+    padding: 20px;
+    border-radius: 15px;
+    border: 1px solid black;
+    background-color: white;
+}
+.child{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 150px;
+    width: auto;
+}
+
+#itemss img{
+    width: 170px;
+    height: 250px;
+}
+.baby{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.baby img{
+    width: 80px;
+    height: 45px;   
+}
+.cooker{
+    width: 270px;
+    height: 100px;
+}
+.little{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+input{
+    width: 1200px;
+    border-radius: 5px;
+    height: 60px;
+    margin-left: 40px;
+}
+.modes{
+    width: 100px;
+    height: 50px;
+    border-radius: 25px;
+    background-color: aqua;
+    position: relative;
+    left: 1600px;
+    bottom: 70px;
+    display: flex;
+}
+.dark{
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: black;
+}
+.aqua{
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background-color: aqua;
+}
